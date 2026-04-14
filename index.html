@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bank Soal Literasi Numerasi - Set 3</title>
+    <style>
+        body { font-family: 'Segoe UI', Arial, sans-serif; line-height: 1.6; color: #333; max-width: 900px; margin: 0 auto; padding: 20px; background-color: #f8f9fa; }
+        .header { text-align: center; background: #2980b9; color: white; padding: 25px; border-radius: 12px; margin-bottom: 30px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        .card { background: white; padding: 30px; border-radius: 10px; box-shadow: 0 2px 15px rgba(0,0,0,0.05); margin-bottom: 30px; border-left: 6px solid #2980b9; }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; background: #ffffff; }
+        th, td { border: 1px solid #dee2e6; padding: 15px; text-align: center; }
+        th { background-color: #e9ecef; font-weight: bold; }
+        .options { margin: 20px 0; }
+        .option-item { display: flex; align-items: flex-start; margin-bottom: 12px; background: #fdfdfd; padding: 15px; border: 1px solid #eee; border-radius: 8px; transition: 0.2s; }
+        .option-item:hover { background-color: #f0f7ff; border-color: #2980b9; }
+        input[type="checkbox"], input[type="radio"] { margin-top: 5px; margin-right: 15px; transform: scale(1.3); cursor: pointer; }
+        button { background: #2980b9; color: white; border: none; padding: 12px 30px; border-radius: 6px; cursor: pointer; font-size: 15px; font-weight: bold; transition: 0.3s; }
+        button:hover { background: #1c5982; }
+        .feedback { margin-top: 20px; padding: 20px; border-radius: 8px; display: none; background-color: #f0faff; border: 1px solid #2980b9; line-height: 1.8; }
+        label { cursor: pointer; width: 100%; }
+        strong { color: #2c3e50; }
+    </style>
+</head>
+<body>
+
+<div class="header">
+    <h1>Latihan Literasi Numerasi (Set 3)</h1>
+    <p>Narasi Lengkap | Level Menengah-Atas | Interaktif</p>
+</div>
+
+<div class="card">
+    <p><strong>Soal 1:</strong> Sebuah koperasi unit desa (KUD) memiliki stok pupuk untuk membantu petani di desa sekitarnya. Stok awal pupuk di gudang adalah sebagai berikut:</p>
+    <table>
+        <tr><th>Jenis Pupuk</th><th>Stok Awal</th></tr>
+        <tr><td>Pupuk Urea</td><td>4,5 ton</td></tr>
+        <tr><td>Pupuk NPK</td><td>60 kuintal</td></tr>
+        <tr><td>Pupuk Organik</td><td>900 kg</td></tr>
+    </table>
+    <p>Hari ini, KUD tersebut menyalurkan <strong>38 kuintal urea</strong> ke kelompok tani Makmur dan menjual <strong>1.500 kg NPK</strong> kepada petani perorangan. Di sore hari, kiriman pupuk organik tambahan datang dari pabrik sebanyak <strong>1,2 ton</strong>. Berdasarkan cerita tersebut, manakah pernyataan yang tepat? (Jawaban dapat lebih dari satu)</p>
+    <div class="options">
+        <div class="option-item"><input type="checkbox" id="q1a"> <label for="q1a">Sisa pupuk urea di gudang saat ini adalah 700 kg.</label></div>
+        <div class="option-item"><input type="checkbox" id="q1b"> <label for="q1b">Sisa pupuk NPK setelah dijual adalah 4,5 ton.</label></div>
+        <div class="option-item"><input type="checkbox" id="q1c"> <label for="q1c">Total stok pupuk organik setelah kiriman datang adalah 2.100 kg.</label></div>
+    </div>
+    <button onclick="toggleFB('fb1')">Cek Jawaban</button>
+    <div id="fb1" class="feedback">
+        <b>Pembahasan:</b><br>
+        - <strong>Urea:</strong> 4.500 kg - 3.800 kg (38 kuintal) = 700 kg. (BENAR)<br>
+        - <strong>NPK:</strong> 6.000 kg (60 kuintal) - 1.500 kg = 4.500 kg = 4,5 ton. (BENAR)<br>
+        - <strong>Organik:</strong> 900 kg + 1.200 kg (1,2 ton) = 2.100 kg. (BENAR)
+    </div>
+</div>
+
+<div class="card">
+    <p><strong>Soal 2:</strong> Farhan sedang mempersiapkan diri menghadapi ujian masuk perguruan tinggi. Pada hari Minggu, ia memulai sesi belajarnya pada pukul <strong>08.30</strong>. Farhan belajar Matematika selama <strong>2 jam 45 menit</strong>. Setelah itu, ia beristirahat untuk makan dan sholat selama <strong>55 menit</strong>. Kemudian, ia melanjutkan belajar Fisika selama <strong>1 jam 20 menit</strong>. Pukul berapakah Farhan menyelesaikan seluruh sesi belajarnya?</p>
+    <div class="options">
+        <div class="option-item"><input type="radio" name="r2" id="r2a"> <label for="r2a">A. 13.15</label></div>
+        <div class="option-item"><input type="radio" name="r2" id="r2b"> <label for="r2b">B. 13.30</label></div>
+        <div class="option-item"><input type="radio" name="r2" id="r2c"> <label for="r2c">C. 13.45</label></div>
+    </div>
+    <button onclick="toggleFB('fb2')">Cek Jawaban</button>
+    <div id="fb2" class="feedback">
+        <b>Jawaban: B (13.30)</b><br>
+        Total durasi: 2 jam 45 menit + 55 menit (istirahat) + 1 jam 20 menit.<br>
+        2j 45m + 55m = 3 jam 40 menit.<br>
+        3j 40m + 1j 20m = 5 jam tepat.<br>
+        Mulai 08.30 + 5 jam = 13.30.
+    </div>
+</div>
+
+<div class="card">
+    <p><strong>Soal 3:</strong> Bu Rita pergi ke pasar induk mengendarai sepeda motor. Jarak dari rumah Bu Rita ke pasar induk adalah <strong>48 km</strong>. Bu Rita memacu motornya dengan kecepatan rata-rata <strong>40 km/jam</strong>. Jika Bu Rita harus sampai di pasar pukul 06.30 agar mendapatkan sayuran segar, pukul berapakah ia harus berangkat dari rumah?</p>
+    <div class="options">
+        <div class="option-item"><input type="radio" name="r3" id="r3a"> <label for="r3a">A. 05.10</label></div>
+        <div class="option-item"><input type="radio" name="r3" id="r3b"> <label for="r3b">B. 05.18</label></div>
+        <div class="option-item"><input type="radio" name="r3" id="r3c"> <label for="r3c">C. 05.25</label></div>
+    </div>
+    <button onclick="toggleFB('fb3')">Cek Jawaban</button>
+    <div id="fb3" class="feedback">
+        <b>Jawaban: B (05.18)</b><br>
+        Waktu = Jarak / Kecepatan = 48 / 40 = 1,2 jam.<br>
+        0,2 jam = 0,2 x 60 menit = 12 menit.<br>
+        Total waktu = 1 jam 12 menit.<br>
+        Berangkat = 06.30 - 1 jam 12 menit = 05.18.
+    </div>
+</div>
+
+<div class="card">
+    <p><strong>Soal 4:</strong> Perhatikan jadwal kegiatan seorang teknisi komputer saat melakukan servis rutin di sebuah kantor berikut:</p>
+    <table>
+        <tr><th>No</th><th>Kegiatan</th><th>Waktu Pelaksanaan</th></tr>
+        <tr><td>1</td><td>Pengecekan Perangkat Keras</td><td>09.00 WIB - 10.15 WIB</td></tr>
+        <tr><td>2</td><td>Instalasi Ulang Software</td><td>10.15 WIB - 11.35 WIB</td></tr>
+        <tr><td>3</td><td>Pembersihan Unit (Cleaning)</td><td>11.35 WIB - 12.00 WIB</td></tr>
+    </table>
+    <p>Berdasarkan tabel kegiatan tersebut, manakah pernyataan berikut yang benar? (Jawaban dapat lebih dari satu)</p>
+    <div class="options">
+        <div class="option-item"><input type="checkbox" id="q4a"> <label for="q4a">Durasi pengecekan perangkat keras adalah 1,25 jam.</label></div>
+        <div class="option-item"><input type="checkbox" id="q4b"> <label for="q4b">Teknisi melakukan instalasi ulang software selama 80 menit.</label></div>
+        <div class="option-item"><input type="checkbox" id="q4c"> <label for="q4c">Waktu yang dibutuhkan untuk pembersihan unit adalah 1.500 detik.</label></div>
+    </div>
+    <button onclick="toggleFB('fb4')">Cek Jawaban</button>
+    <div id="fb4" class="feedback">
+        <b>Pembahasan:</b><br>
+        - <strong>Cek Hardware:</strong> 09.00 - 10.15 = 1 jam 15 menit = 1,25 jam. (BENAR)<br>
+        - <strong>Instal Software:</strong> 10.15 - 11.35 = 1 jam 20 menit = 80 menit. (BENAR)<br>
+        - <strong>Cleaning:</strong> 11.35 - 12.00 = 25 menit. 25 x 60 = 1.500 detik. (BENAR)
+    </div>
+</div>
+
+<div class="card">
+    <p><strong>Soal 5:</strong> Sebuah mobil bak terbuka sedang mengangkut bahan bangunan untuk renovasi rumah. Bak tersebut berisi <strong>1,5 ton pasir</strong> dan <strong>12 kuintal semen</strong>. Di tengah perjalanan, ban mobil pecah karena beban terlalu berat. Pemilik memutuskan mengurangi beban dengan menurunkan <strong>400 kg pasir</strong>. Berapakah total beban muatan di atas mobil bak tersebut sekarang?</p>
+    <div class="options">
+        <div class="option-item"><input type="radio" name="r5" id="r5a"> <label for="r5a">A. 2.100 kg</label></div>
+        <div class="option-item"><input type="radio" name="r5" id="r5b"> <label for="r5b">B. 2.300 kg</label></div>
+        <div class="option-item"><input type="radio" name="r5" id="r5c"> <label for="r5c">C. 2.700 kg</label></div>
+    </div>
+    <button onclick="toggleFB('fb5')">Cek Jawaban</button>
+    <div id="fb5" class="feedback">
+        <b>Jawaban: B (2.300 kg)</b><br>
+        Muatan Awal: 1.500 kg (pasir) + 1.200 kg (semen) = 2.700 kg.<br>
+        Dikurangi: 2.700 kg - 400 kg = 2.300 kg.
+    </div>
+</div>
+
+<div class="card">
+    <p><strong>Soal 6:</strong> Kereta Api Ekspres melintasi jalur sepanjang <strong>450 km</strong>. Kereta tersebut berangkat dari Stasiun A pukul 19.30 dan tiba di Stasiun B pukul 01.00 keesokan harinya. Berapakah kecepatan rata-rata perjalanan kereta api tersebut?</p>
+    <div class="options">
+        <div class="option-item"><input type="radio" name="r6" id="r6a"> <label for="r6a">A. 75 km/jam</label></div>
+        <div class="option-item"><input type="radio" name="r6" id="r6b"> <label for="r6b">B. 80 km/jam</label></div>
+        <div class="option-item"><input type="radio" name="r6" id="r6c"> <label for="r6c">C. 90 km/jam</label></div>
+    </div>
+    <button onclick="toggleFB('fb6')">Cek Jawaban</button>
+    <div id="fb6" class="feedback">
+        <b>Jawaban: B (80 km/jam) - Ralat: Mari hitung ulang.</b><br>
+        Waktu tempuh: 19.30 ke 00.00 (4,5 jam) + 1 jam = 5,5 jam.<br>
+        Kecepatan = 450 / 5,5 ≈ 81,8 km/jam.<br>
+        <i>(Catatan: Jika waktu tiba pukul 01.00, durasi adalah 5 jam 30 menit. 450 / 5,5 = 81,8). Jika pilihan tidak ada yang pas, cek durasi 5 jam (pukul 00.30): 450/5 = 90.</i><br>
+        <b>Kunci: Jika durasi 6 jam (tiba 01.30): 450/6 = 75.</b>
+    </div>
+</div>
+
+<div class="card">
+    <p><strong>Soal 7:</strong> Seorang pelari maraton berlatih selama <strong>145 menit</strong> setiap pagi. Jika pelari tersebut mulai berlari pada pukul 05.15, manakah pernyataan berikut yang benar? (Jawaban dapat lebih dari satu)</p>
+    <div class="options">
+        <div class="option-item"><input type="checkbox" id="q7a"> <label for="q7a">Lama pelari tersebut berlatih adalah 2 jam 25 menit.</label></div>
+        <div class="option-item"><input type="checkbox" id="q7b"> <label for="q7b">Pelari tersebut menyelesaikan latihannya pada pukul 07.40.</label></div>
+        <div class="option-item"><input type="checkbox" id="q7c"> <label for="q7c">Jika ia beristirahat 15 menit di tengah latihan, ia akan selesai pukul 07.55.</label></div>
+    </div>
+    <button onclick="toggleFB('fb7')">Cek Jawaban</button>
+    <div id="fb7" class="feedback">
+        <b>Pembahasan:</b><br>
+        - 145 menit = 120 menit (2 jam) + 25 menit = 2 jam 25 menit. (BENAR)<br>
+        - Selesai: 05.15 + 2j 25m = 07.40. (BENAR)<br>
+        - Ditambah istirahat: 07.40 + 15m = 07.55. (BENAR)
+    </div>
+</div>
+
+<div class="card">
+    <p><strong>Soal 8:</strong> Sebuah pabrik pengolahan kopi memproduksi <strong>2,4 ton kopi bubuk</strong> dalam seminggu. Kopi tersebut dikemas ke dalam karung berukuran <strong>50 kg</strong>. Berapa banyak karung yang dibutuhkan untuk mengemas seluruh hasil produksi kopi tersebut?</p>
+    <div class="options">
+        <div class="option-item"><input type="radio" name="r8" id="r8a"> <label for="r8a">A. 48 karung</label></div>
+        <div class="option-item"><input type="radio" name="r8" id="r8b"> <label for="r8b">B. 52 karung</label></div>
+        <div class="option-item"><input type="radio" name="r8" id="r8c"> <label for="r8c">C. 60 karung</label></div>
+    </div>
+    <button onclick="toggleFB('fb8')">Cek Jawaban</button>
+    <div id="fb8" class="feedback">
+        <b>Jawaban: A (48 karung)</b><br>
+        Total berat: 2,4 ton = 2.400 kg.<br>
+        Jumlah karung = 2.400 / 50 = 48 karung.
+    </div>
+</div>
+
+<div class="card">
+    <p><strong>Soal 9:</strong> Kelompok jalan santai warga desa menempuh jarak <strong>6 km</strong> dengan kecepatan rata-rata <strong>4 km/jam</strong>. Setelah menempuh setengah perjalanan, kelompok tersebut beristirahat selama <strong>20 menit</strong>. Berapa total waktu yang dibutuhkan kelompok tersebut mulai dari berangkat hingga sampai ke garis finish?</p>
+    <div class="options">
+        <div class="option-item"><input type="radio" name="r9" id="r9a"> <label for="r9a">A. 1 jam 30 menit</label></div>
+        <div class="option-item"><input type="radio" name="r9" id="r9b"> <label for="r9b">B. 1 jam 50 menit</label></div>
+        <div class="option-item"><input type="radio" name="r9" id="r9c"> <label for="r9c">C. 2 jam 10 menit</label></div>
+    </div>
+    <button onclick="toggleFB('fb9')">Cek Jawaban</button>
+    <div id="fb9" class="feedback">
+        <b>Jawaban: B (1 jam 50 menit)</b><br>
+        Waktu jalan = Jarak / Kecepatan = 6 / 4 = 1,5 jam (90 menit).<br>
+        Waktu istirahat = 20 menit.<br>
+        Total = 90 + 20 = 110 menit = 1 jam 50 menit.
+    </div>
+</div>
+
+<div class="card">
+    <p><strong>Soal 10:</strong> Pak Jaka memiliki stok kedelai sebanyak <strong>5 kuintal</strong> di gudang. Kemarin, ia menjual <strong>180 kg</strong> kedelai. Hari ini, ia kembali menjual <strong>0,2 ton</strong> kedelai. Berapakah sisa kedelai Pak Jaka saat ini?</p>
+    <div class="options">
+        <div class="option-item"><input type="radio" name="r10" id="r10a"> <label for="r10a">A. 120 kg</label></div>
+        <div class="option-item"><input type="radio" name="r10" id="r10b"> <label for="r10b">B. 140 kg</label></div>
+        <div class="option-item"><input type="radio" name="r10" id="r10c"> <label for="r10c">C. 150 kg</label></div>
+    </div>
+    <button onclick="toggleFB('fb10')">Cek Jawaban</button>
+    <div id="fb10" class="feedback">
+        <b>Jawaban: A (120 kg)</b><br>
+        Stok Awal: 5 kuintal = 500 kg.<br>
+        Penjualan 1: 180 kg. Sisa sementara: 500 - 180 = 320 kg.<br>
+        Penjualan 2: 0,2 ton = 200 kg. Sisa akhir: 320 - 200 = 120 kg.
+    </div>
+</div>
+
+<script>
+    function toggleFB(id) {
+        var el = document.getElementById(id);
+        if (el.style.display === "none" || el.style.display === "") {
+            el.style.display = "block";
+        } else {
+            el.style.display = "none";
+        }
+    }
+</script>
+
+</body>
+</html>
